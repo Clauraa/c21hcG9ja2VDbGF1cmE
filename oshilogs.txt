@@ -12,38 +12,38 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Claura =====
-[1]Claura      |07:53:20 | 01-01-2027| login OK @clauraa_e | score=5230 rank=758
-[1]Claura      |07:53:20 | 01-01-2027| serverTime=2027-01-01T07:53:20.000Z local=2027-01-01T07:53:20.623Z
+[1]Claura      |07:32:42 | 02-01-2027| login OK @clauraa_e | score=5270 rank=747
+[1]Claura      |07:32:42 | 02-01-2027| serverTime=2027-01-02T07:32:42.000Z local=2027-01-02T07:32:42.561Z
 --> [1]Claura menjalankan: Claim Daily
-[1]Claura      |07:53:22 | 01-01-2027| daily: OK +10 poin score=5240
+[1]Claura      |07:32:44 | 02-01-2027| daily: OK +10 poin score=5280
 --> [1]Claura menjalankan: Auto All Tasks (3 pending)
-[1]Claura      |07:53:23 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/clauraa_e/status/2138905860078165341
-[1]Claura      |07:53:23 | 01-01-2027| delay 10s...
-[1]Claura      |07:53:37 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/clauraa_e/status/2138905886188225289
-[1]Claura      |07:53:37 | 01-01-2027| delay 10s...
-[1]Claura      |07:53:48 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/clauraa_e/status/2138905901692911686
-[1]Claura      |07:53:48 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Claura      |07:53:49 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/clauraa_e/status/2138905912807964340
+[1]Claura      |07:32:45 | 02-01-2027| [1/3] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/clauraa_e/status/2139263126464249334
+[1]Claura      |07:32:45 | 02-01-2027| delay 10s...
+[1]Claura      |07:32:57 | 02-01-2027| [2/3] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/clauraa_e/status/2139263065018163509
+[1]Claura      |07:32:57 | 02-01-2027| delay 10s...
+[1]Claura      |07:33:08 | 02-01-2027| [3/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213917023023265 | proof=https://x.com/clauraa_e/status/2139263126140177051
+[1]Claura      |07:33:08 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Claura      |07:33:09 | 02-01-2027| [1/1] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0b1202cd-a0b3-4a06-83ab-06258644120e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139170230232654 | proof=https://x.com/clauraa_e/status/2139263234319632510
 --> [1]Claura menjalankan: Watch Anime
-[1]Claura      |07:53:50 | 01-01-2027| watch: semua video sudah completed
+[1]Claura      |07:33:10 | 02-01-2027| watch: semua video sudah completed
 --> [1]Claura menjalankan: Read Article
-[1]Claura      |07:53:51 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Claura      |07:53:51 | 01-01-2027| mint eligibility: {"userId":"1597309875570495488","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@eclaura","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Claura      |07:53:51 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Claura      |07:33:10 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Claura      |07:33:11 | 02-01-2027| mint eligibility: {"userId":"1597309875570495488","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@eclaura","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Claura      |07:33:11 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Claura menjalankan: Quiz Anime
 --> [1]Claura menjalankan: Music Missions (realtime, bisa lama!)
-[1]Claura      |07:53:53 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Claura      |07:53:53 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Claura      |07:53:53 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Claura      |07:53:53 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Claura      |07:33:12 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Claura      |07:33:13 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Claura      |07:33:13 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Claura      |07:33:13 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Claura menjalankan: Claim Missions
-[1]Claura      |07:53:54 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Claura      |07:53:54 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Claura      |07:53:54 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Claura      |07:33:13 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Claura      |07:33:13 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Claura      |07:33:13 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Claura menjalankan: Check Eligibility
 
 --- eligibility [1]Claura ---
-  @clauraa_e | score=5230 rank=758
+  @clauraa_e | score=5270 rank=747
   tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Claura menjalankan: Read Manga
-[1]Claura      |07:53:56 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Claura      |07:33:15 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Claura menjalankan: Get Gift
-[1]Claura      |07:53:57 | 01-01-2027| gift: 3/12 belum diterima
-[1]Claura      |07:53:58 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Claura      |07:54:00 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Claura      |07:54:03 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Claura      |07:33:17 | 02-01-2027| gift: 3/12 belum diterima
+[1]Claura      |07:33:18 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Claura      |07:33:20 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Claura      |07:33:23 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Claura menjalankan: Setup Profile
-[1]Claura      |07:54:05 | 01-01-2027| profile: bio="Nothing" fav=- rewardAt=1791416332
-[1]Claura      |07:54:05 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Claura      |07:33:25 | 02-01-2027| profile: bio="Nothing" fav=- rewardAt=1791416332
+[1]Claura      |07:33:25 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Claura menjalankan: Bind Wallet
-[1]Claura      |07:54:05 | 01-01-2027| wallet: sudah terikat 9CwjcwvJLa... (solana)
+[1]Claura      |07:33:26 | 02-01-2027| wallet: sudah terikat 9CwjcwvJLa... (solana)
 
 == RINGKASAN ==
 - Claura: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
